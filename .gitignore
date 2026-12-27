@@ -1,0 +1,19 @@
+
+# API keys and secrets
+.env
+.env.*
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code local settings
+.vscode/
+
+# Generated research files
+research_output.txt
+research_output.md
